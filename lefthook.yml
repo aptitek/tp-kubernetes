@@ -1,0 +1,14 @@
+pre-commit:
+  commands:
+    garde-check:
+      run: garde check --staged --format agent
+
+commit-msg:
+  commands:
+    garde-commit-msg:
+      run: garde commit-msg {1}
+
+pre-push:
+  commands:
+    garde-full:
+      run: garde check --no-cache

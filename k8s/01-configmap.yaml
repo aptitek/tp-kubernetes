@@ -1,0 +1,27 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: aptispace-prod
+data:
+  APP_ENV: "production"
+  DB_HOST: "postgres-svc"
+  DB_PORT: "5432"
+  DB_NAME: "app_prod"
+  LOG_LEVEL: "info"
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: webapp-v1-html
+  namespace: aptispace-prod
+data:
+  index.html: "aptispace-webapp version=v1 track=stable\n"
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: webapp-v2-html
+  namespace: aptispace-prod
+data:
+  index.html: "aptispace-webapp version=v2 track=canary\n"

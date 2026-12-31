@@ -1,0 +1,5 @@
+.env
+.garde-fou-cache/
+*.kubeconfig
+*.key
+*.crt
